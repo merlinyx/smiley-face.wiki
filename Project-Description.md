@@ -16,3 +16,7 @@ Design decisions:
 3. The levels of alerts, how do you divide those?
 4. Whether we want a UI for users to see detected faces.
 5. Whether to store photos locally in the Pi and then upload to GCP instances or directly upload when a photo is taken. 
+
+Useful links:
+1. https://docs.python.org/2.7/library/email-examples.html
+2. https://alvinalexander.com/linux-unix/how-use-scp-without-password-backups-copy
