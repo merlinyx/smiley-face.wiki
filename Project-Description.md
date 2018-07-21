@@ -20,3 +20,6 @@ Design decisions:
 Useful links:
 1. https://docs.python.org/2.7/library/email-examples.html
 2. https://alvinalexander.com/linux-unix/how-use-scp-without-password-backups-copy
+
+Presentation:
+https://docs.google.com/presentation/d/11-omEki1shaXTJZQja4583kdRFqr8GYUz-bHmEn9HLo/edit?usp=sharing
